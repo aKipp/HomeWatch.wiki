@@ -1,2 +1,1 @@
-Welcome to the HomeWatch wiki!
-test
+Hier kommt bald was sinnvolles
