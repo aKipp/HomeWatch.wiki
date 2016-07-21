@@ -1,1 +1,0 @@
-meineSidebar
